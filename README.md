@@ -87,3 +87,5 @@ $ EIGHTBF_HOST=../8bf-host/target/release/8bf-host make test
 ## License
 
 MIT. See `LICENSE`. Photoshop is a trademark of Adobe.
+
+krita-8bfhost-bridge is maintained by [Distortionary](https://distortionary.com).
